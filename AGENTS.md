@@ -13,11 +13,15 @@ Estas orientações se aplicam a todo o repositório.
 
 - Siga as convenções do código existente nos arquivos relacionados à tarefa.
 - Verifique o código antes de afirmar quais funcionalidades estão implementadas.
+- Use `npm run format` para aplicar o Prettier aos arquivos do projeto
+  abrangidos pela configuração de formatação.
 
 ## Validação
 
 - Execute as verificações disponíveis e pertinentes à alteração, conforme os
   scripts do `package.json`.
+- Use `npm run lint` para verificar o código com o ESLint.
+- Use `npm run format:check` para conferir a formatação com o Prettier.
 - Informe quais verificações foram realizadas e eventuais limitações.
 
 ## Manutenção destas instruções
