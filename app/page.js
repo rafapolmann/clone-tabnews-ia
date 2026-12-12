@@ -39,7 +39,7 @@ export default function Home() {
     <main>
       <Celebration />
       <p className="eyebrow">TabNews</p>
-      <h1>Em Construção</h1>
+      <h1>Em construção</h1>
       <p className="description">
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
