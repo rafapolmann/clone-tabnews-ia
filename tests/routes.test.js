@@ -68,7 +68,3 @@ test("GET /api/v1/status retorna a hora atual e as métricas do PostgreSQL", asy
     client.release();
   }
 });
-
-test("valida o CI com um teste sem asserção", async () => {
-  await fetch(`${baseUrl}/api/v1/status`);
-});
