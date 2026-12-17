@@ -30,7 +30,9 @@ Em `dependencies.database`, a resposta informa a versão do PostgreSQL
 de conexões abertas no banco atual (`opened_connections`), incluindo a
 conexão usada pela consulta.
 
-Em produção, configure `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_DB`,
+Quando definida, `DATABASE_URL` tem prioridade e usa SSL por padrão.
+O driver respeita o parâmetro `sslmode` da URL. Para o Preview na Vercel,
+use a URL de conexão do Neon. Sem a URL, configure `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_DB`,
 `POSTGRES_USER` e `POSTGRES_PASSWORD` no ambiente do servidor.
 
 ## Testes E2E
