@@ -18,6 +18,8 @@ Estas orientações se aplicam a todo o repositório.
 
 ## Validação
 
+- Toda rota deve ter um teste E2E que faça requisições HTTP ao servidor real
+  e use um banco de dados real, sem mocks de servidor ou banco.
 - Execute as verificações disponíveis e pertinentes à alteração, conforme os
   scripts do `package.json`.
 - Use `npm run lint` para verificar o código com o ESLint.
