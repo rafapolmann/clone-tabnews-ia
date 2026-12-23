@@ -16,6 +16,14 @@ Estas orientações se aplicam a todo o repositório.
 - Use `npm run format` para aplicar o Prettier aos arquivos do projeto
   abrangidos pela configuração de formatação.
 
+## GitHub Flow
+
+- Siga o GitHub Flow. Antes de iniciar cada alteração, atualize a branch padrão
+  (`main` ou `master`, conforme o repositório) com a versão do remoto e crie
+  uma branch de trabalho a partir dela.
+- Abra um pull request para a branch padrão. Após confirmar o merge, volte
+  à branch padrão, atualize-a e exclua a branch de trabalho local e remota.
+
 ## Validação
 
 - Toda rota deve ter um teste E2E que faça requisições HTTP ao servidor real
