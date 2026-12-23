@@ -9,7 +9,7 @@ da animação só é carregada no navegador quando ela será exibida.
 A consulta exige conexão com a internet no servidor; se falhar, a página
 informa que o total está temporariamente indisponível.
 
-Requer Node.js 20.9 ou superior.
+Requer Node.js 26. Com o nvm, execute `nvm install` na raiz do projeto para instalar e ativar a versão indicada em `.nvmrc`.
 
 ```sh
 npm install
